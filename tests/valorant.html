@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>无畏契约段位测试</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="test-page">
+
+  <!-- 测试头部 -->
+  <header class="test-header" style="background:#1a1a2e; border-color:#2d2d4e;">
+    <button class="btn-back" onclick="goBack()" style="background:#2d2d4e; border-color:#3d3d5e; color:#fff;">← 返回</button>
+    <div class="test-header-info">
+      <div class="test-header-title" style="color:#fff;">⚔️ 无畏契约段位测试</div>
+      <div class="test-header-sub" style="color:#94a3b8;">35道题 · 约5分钟</div>
+    </div>
+  </header>
+
+  <!-- 进度条 -->
+  <div class="progress-bar-wrap" style="background:#1a1a2e; border-color:#2d2d4e;">
+    <div class="progress-info" style="color:#64748b;">
+      <span id="progressText">第 1 题 / 共 35 题</span>
+      <span id="progressPercent">0%</span>
+    </div>
+    <div class="progress-bar" style="background:#2d2d4e;">
+      <div class="progress-fill progress-fill-red" id="progressFill" style="width:0%"></div>
+    </div>
+  </div>
+
+  <!-- 测试主体 -->
+  <div class="test-body" id="testBody" style="background:#111827; min-height:calc(100vh - 130px);">
+    <div class="question-card" id="questionCard" style="background:#1a1a2e; border-color:#2d2d4e;">
+      <div class="question-num" id="questionNum" style="color:#ff4655;">第 01 题</div>
+      <div class="question-text" id="questionText" style="color:#f1f5f9;"></div>
+      <div class="options-list" id="optionsList"></div>
+      <button id="prevBtn" onclick="prevQuestion()" style="display:none; margin-top:20px; background:#2d2d4e;border:1px solid #3d3d5e;color:#fff;padding:10px 20px;border-radius:10px;cursor:pointer;font-size:14px;">← 上一题</button>
+    </div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/valorant.js"></script>
+</body>
+</html>

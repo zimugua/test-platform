@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>趣味测试中心</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- 背景装饰 -->
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+  <div class="bg-orb bg-orb-3"></div>
+
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-brand">🎯 趣味测试中心</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link active">🏠 首页</a>
+      <a href="results.html" class="nav-link">📋 我的结果</a>
+    </div>
+  </nav>
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="hero-emoji">🎮</div>
+    <h1 class="hero-title">探索你的另一面</h1>
+    <p class="hero-sub">精选趣味心理测试 · 仅供娱乐 · 发现未知的自己</p>
+  </section>
+
+  <!-- 测试卡片区 -->
+  <section class="cards-section">
+    <div class="cards-grid">
+
+      <!-- 卡片1：2026精神状态 -->
+      <div class="test-card" data-theme="mental">
+        <div class="card-banner" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+          <div class="card-banner-emoji">🧠</div>
+          <div class="card-banner-title">精神状态诊断</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">2026 精神状态诊断报告</h3>
+          <p class="card-desc">2026年全新版本，通过40道精心设计的题目，诊断你当前的精神状态。焦虑指数、幸福指数、抗压能力全面分析，生成专属于你的精神状态报告。</p>
+          <div class="card-meta">
+            <span class="meta-tag">🧩 40道题</span>
+            <span class="meta-tag">⏱️ 约5分钟</span>
+            <span class="meta-tag">📊 15种结果</span>
+          </div>
+          <div class="card-actions">
+            <a href="tests/mental.html" class="btn btn-primary btn-purple btn-block">🧠 开始测试</a>
+            <a href="results.html?filter=mental" class="btn btn-outline btn-block">📋 查看所有结果</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 卡片2：无畏契约 -->
+      <div class="test-card" data-theme="valorant">
+        <div class="card-banner" style="background: linear-gradient(135deg, #1a1a2e 0%, #ff4655 100%);">
+          <div class="card-banner-emoji">⚔️</div>
+          <div class="card-banner-title">无畏契约</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">无畏契约段位测试</h3>
+          <p class="card-desc">完全基于VALORANT游戏知识的36道测试题！涵盖武器数据、角色技能、地图理解、经济博弈等，真实还原游戏段位体系：黑铁到无畏战魂，测出你在特务世界的真正实力！</p>
+          <div class="card-meta">
+            <span class="meta-tag">🧩 36道题</span>
+            <span class="meta-tag">⏱️ 约6分钟</span>
+            <span class="meta-tag">⚔️ 25种段位</span>
+          </div>
+          <div class="card-actions">
+            <a href="tests/valorant.html" class="btn btn-primary btn-red btn-block">⚔️ 开始测试</a>
+            <a href="results.html?filter=valorant" class="btn btn-outline btn-block">📋 查看所有段位</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 卡片3：情商 -->
+      <div class="test-card" data-theme="eq">
+        <div class="card-banner" style="background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);">
+          <div class="card-banner-emoji">💛</div>
+          <div class="card-banner-title">情商测试</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">情商 (EQ) 测试</h3>
+          <p class="card-desc">基于Bar-On情商模型设计的45道专业题目，从自我认知、情绪管理、同理心、社交技能等多个维度全面评估你的情商水平。10种结果，深度解读你的情感智慧。</p>
+          <div class="card-meta">
+            <span class="meta-tag">🧩 45道题</span>
+            <span class="meta-tag">⏱️ 约6分钟</span>
+            <span class="meta-tag">💛 10种结果</span>
+          </div>
+          <div class="card-actions">
+            <a href="tests/eq.html" class="btn btn-primary btn-yellow btn-block">💛 开始测试</a>
+            <a href="results.html?filter=eq" class="btn btn-outline btn-block">📋 查看所有结果</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 底部免责 -->
+  <footer class="site-footer">
+    <div class="footer-disclaimer">
+      <div class="disclaimer-icon">⚠️</div>
+      <div class="disclaimer-text">
+        <strong>免责声明</strong><br/>
+        本网站所有测试结果仅供娱乐消遣，不具备专业心理评测、医疗诊断或任何权威性。
+        测试结果不代表你的真实能力或健康状况，请勿将其作为重大人生决策的依据。
+        如有心理困扰或健康疑虑，请寻求专业医生或心理咨询师的帮助。
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 趣味测试中心 · 用心做测试 · 仅供娱乐</p>
+  </footer>
+
+</body>
+</html>
